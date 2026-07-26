@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>EcoMeter – Carbon Footprint Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="logo">EcoMeter</div>
+    <nav>
+      <a href="#hero">Home</a>
+      <a href="#features">Features</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="hero" class="hero">
+      <div class="hero-text">
+        <h1>Track and reduce your daily carbon footprint.</h1>
+        <p>Log your travel, electricity, food, and shopping. Get instant CO₂ estimates and eco-friendly tips.</p>
+        <button class="primary-btn" id="btn-start">Start your journey</button>
+      </div>
+      <div class="hero-card">
+        <h2>Today’s Carbon Score</h2>
+        <div class="circle-score small">
+          <span>0 kg CO₂</span>
+        </div>
+        <p class="subtitle small">Sign in to see your own footprint.</p>
+      </div>
+    </section>
+
+    <!-- Auth section -->
+    <section class="auth-section">
+      <!-- Login -->
+      <div class="auth-card" id="screen-login">
+        <h2>Sign in</h2>
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" id="login-email" placeholder="you@example.com">
+        </div>
+        <div class="form-group">
+          <label>Password</label>
+          <input type="password" id="login-password" placeholder="••••••••">
+        </div>
+        <button class="primary-btn" id="login-btn">Login</button>
+        <p class="switch-text">
+          Don’t have an account?
+          <a href="#" id="link-go-register">Create account</a>
+        </p>
+      </div>
+
+      <!-- Register -->
+      <div class="auth-card hidden" id="screen-register">
+        <h2>Create account</h2>
+        <div class="form-group">
+          <label>Username</label>
+          <input type="text" id="reg-username" placeholder="Your name">
+        </div>
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" id="reg-email" placeholder="you@example.com">
+        </div>
+        <div class="form-group">
+          <label>Password</label>
+          <input type="password" id="reg-password" placeholder="Create password">
+        </div>
+        <div class="form-group">
+          <label>Re-enter password</label>
+          <input type="password" id="reg-password2" placeholder="Repeat password">
+        </div>
+        <button class="primary-btn" id="register-btn">Register</button>
+        <p class="switch-text">
+          Already have an account?
+          <a href="#" id="link-go-login">Login here</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- Features strip -->
+    <section id="features" class="features-strip">
+      <div class="feature-item">
+        <h3>Simple tracking</h3>
+        <p>Enter distance, kWh, food and shopping in one clean dashboard.</p>
+      </div>
+      <div class="feature-item">
+        <h3>Eco AI assistant</h3>
+        <p>Describe your day in plain text and get estimated kWh and CO₂.</p>
+      </div>
+      <div class="feature-item">
+        <h3>Badges & tips</h3>
+        <p>Unlock badges and get suggestions to lower your footprint.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>EcoMeter – Carbon Footprint Tracker</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+
+</html>

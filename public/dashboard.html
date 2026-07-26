@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>EcoMeter Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dashboard-body">
+  <header class="site-header">
+    <div class="logo">EcoMeter</div>
+    <nav>
+      <span id="header-username"></span>
+      <button class="link-btn small" id="logout-btn">Logout</button>
+    </nav>
+  </header>
+
+  <main class="dashboard-layout">
+    <!-- Left column: score + track -->
+    <section class="dash-left">
+      <div class="panel">
+        <h2>Carbon score</h2>
+        <div class="circle-score">
+          <span id="total-co2">0 kg CO₂</span>
+        </div>
+        <p class="subtitle small">Start tracking your daily footprint.</p>
+      </div>
+
+      <div class="panel">
+        <h3>Track activities</h3>
+        <div class="card-grid">
+          <div class="card">
+            <h4>Travel</h4>
+            <input type="number" id="travel-km" placeholder="Distance (km)">
+          </div>
+          <div class="card">
+            <h4>Electricity</h4>
+            <input type="number" id="electricity-kwh" placeholder="Usage (kWh)">
+          </div>
+          <div class="card">
+            <h4>Food</h4>
+            <input type="number" id="food-kg" placeholder="Food (kg)">
+          </div>
+          <div class="card">
+            <h4>Shopping</h4>
+            <input type="number" id="shopping-items" placeholder="Items bought">
+          </div>
+        </div>
+        <button class="primary-btn full-width" id="save-emission-btn">Calculate CO₂</button>
+      </div>
+    </section>
+
+    <!-- Right column: tabs -->
+    <section class="dash-right">
+      <div class="tabs-header">
+        <button data-target="section-log" class="tab-btn active">Emissions</button>
+        <button data-target="section-tips" class="tab-btn">Suggestions</button>
+        <button data-target="section-badges" class="tab-btn">Badges</button>
+        <button data-target="section-profile" class="tab-btn">Profile</button>
+        <button data-target="section-chat" class="tab-btn">Eco AI</button>
+      </div>
+
+      <div class="tabs-content">
+        <!-- Emission log -->
+        <section class="tab-section" id="section-log">
+          <h3>Recent emissions</h3>
+          <ul id="records-list" class="list"></ul>
+        </section>
+
+        <!-- Suggestions -->
+        <section class="tab-section hidden" id="section-tips">
+          <h3>Eco tips</h3>
+          <div class="card">
+            <h4 id="tip-title">Use reusable bags</h4>
+            <p id="tip-impact">Impact: -1.5 kg CO₂ per week</p>
+            <p id="tip-desc">Reduces plastic waste and emissions from manufacturing.</p>
+            <button class="secondary-btn" id="btn-next-tip">More tips</button>
+          </div>
+        </section>
+
+        <!-- Badges -->
+        <section class="tab-section hidden" id="section-badges">
+          <h3>Achievements</h3>
+          <div class="card-grid small-cards">
+            <div class="badge-circle"></div>
+            <div class="badge-circle"></div>
+            <div class="badge-circle"></div>
+          </div>
+          <p class="subtitle small">Badges unlock as your monthly emissions drop.</p>
+        </section>
+
+        <!-- Profile -->
+        <section class="tab-section hidden" id="section-profile">
+          <h3>Your profile</h3>
+          <div class="card">
+            <div class="avatar-circle"></div>
+            <h4 id="profile-username">Username</h4>
+            <p id="profile-summary">Quick status: 0 kg CO₂ emitted.</p>
+          </div>
+        </section>
+
+        <!-- Eco AI chat -->
+        <section class="tab-section hidden" id="section-chat">
+          <h3>Eco AI assistant</h3>
+          <div class="card">
+            <p class="subtitle small">
+              Describe your day: “travelled 25 minutes to college, laptop 5 hrs, fan 7 hrs, phone 9 hrs, light 9 hrs”.
+            </p>
+            <textarea id="chat-input" rows="4" placeholder="Type your activities here..."></textarea>
+            <button class="primary-btn" id="btn-chat-estimate">Estimate kWh & CO₂</button>
+            <p id="chat-result" class="subtitle small"></p>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>EcoMeter Dashboard</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
